@@ -1,0 +1,6 @@
+[
+  { "name": "01-shot1.jpg", "query": "?shot=1", "width": 1280, "height": 900 },
+  { "name": "02-shot2.jpg", "query": "?shot=2", "width": 1280, "height": 900 },
+  { "name": "03-shot3.jpg", "query": "?shot=3", "width": 1280, "height": 900 },
+  { "name": "04-shot4.jpg", "query": "?shot=4", "width": 1280, "height": 900 }
+]
